@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "binary-search",
+    "name": "Binary Search",
+    "tagId": "11"
+  },
+  "updatedAt": "2026-12-20T15:51:59.596Z",
+  "problems": [
+    {
+      "frontendId": "35",
+      "title": "Search Insert Position",
+      "slug": "search-insert-position",
+      "problemName": "0035-search-insert-position",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/search-insert-position/",
+      "folderPath": "LeetCode/0035-search-insert-position/",
+      "readmePath": "LeetCode/0035-search-insert-position/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0035-search-insert-position.py",
+          "path": "LeetCode/0035-search-insert-position/0035-search-insert-position.py",
+          "sha": "6bfa7bb292765febe3382e0cfbdf3e5af78e9420",
+          "lastSyncedAt": "2026-12-20T15:51:59.596Z"
+        }
+      ]
+    }
+  ]
+}
