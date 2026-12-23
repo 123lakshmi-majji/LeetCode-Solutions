@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "linked-list",
+    "name": "Linked List",
+    "tagId": "7"
+  },
+  "updatedAt": "2026-12-23T17:01:50.729Z",
+  "problems": [
+    {
+      "frontendId": "83",
+      "title": "Remove Duplicates from Sorted List",
+      "slug": "remove-duplicates-from-sorted-list",
+      "problemName": "0083-remove-duplicates-from-sorted-list",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/remove-duplicates-from-sorted-list/",
+      "folderPath": "LeetCode/0083-remove-duplicates-from-sorted-list/",
+      "readmePath": "LeetCode/0083-remove-duplicates-from-sorted-list/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0083-remove-duplicates-from-sorted-list.py",
+          "path": "LeetCode/0083-remove-duplicates-from-sorted-list/0083-remove-duplicates-from-sorted-list.py",
+          "sha": "3bc4fedf0be0d961dd8ae9eae52cade4329e8375",
+          "lastSyncedAt": "2026-12-23T17:01:50.729Z"
+        }
+      ]
+    }
+  ]
+}
