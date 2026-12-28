@@ -5,7 +5,7 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 4 | 4 | 0 | 0 |
+| 5 | 5 | 0 | 0 |
 
 ## Activity
 
@@ -18,18 +18,19 @@ Contains topicwise list of solved problems.
 | 2026-12-20 | 1 |
 | 2026-12-22 | 1 |
 | 2026-12-23 | 1 |
-| 2026-12-28 | 1 |
+| 2026-12-28 | 2 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 2 | 50% |
-| Binary Search | 1 | 25% |
-| Bit Manipulation | 1 | 25% |
-| Linked List | 1 | 25% |
-| String | 1 | 25% |
-| Two Pointers | 1 | 25% |
+| Array | 2 | 40% |
+| String | 2 | 40% |
+| Two Pointers | 2 | 40% |
+| Binary Search | 1 | 20% |
+| Bit Manipulation | 1 | 20% |
+| Greedy | 1 | 20% |
+| Linked List | 1 | 20% |
 
 ## Topics
 
@@ -38,8 +39,9 @@ Contains topicwise list of solved problems.
 | [Array](Topics/array/) | 2 |
 | [Binary Search](Topics/binary-search/) | 1 |
 | [Bit Manipulation](Topics/bit-manipulation/) | 1 |
+| [Greedy](Topics/greedy/) | 1 |
 | [Hash Table](Topics/hash-table/) | 1 |
 | [Linked List](Topics/linked-list/) | 1 |
-| [String](Topics/string/) | 1 |
-| [Two Pointers](Topics/two-pointers/) | 1 |
+| [String](Topics/string/) | 2 |
+| [Two Pointers](Topics/two-pointers/) | 2 |
 <!---LeetHub Summary End-->
